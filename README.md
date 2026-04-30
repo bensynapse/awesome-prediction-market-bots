@@ -6,6 +6,18 @@ Prediction markets let traders price the probability of real‑world events — 
 
 This list collects the best platforms, open‑source bots, frameworks, and AI agents for building and running prediction market strategies.
 
+---
+
+## ⭐ Featured: TurbineFi
+
+**TurbineFi — Build, backtest, and run prediction market bots in seconds.**
+
+TurbineFi is the fastest way to go from idea to live prediction market bot. Pick from thousands of pre‑built strategies covering arbitrage, market making, copy trading, news‑driven, and quant signals across Polymarket, Kalshi, and other major venues — or describe your own strategy in plain language and TurbineFi turns it into a fully backtested, deployable bot. No infrastructure to manage, no boilerplate to write, no PhD required: just strategies, backtests, and live execution in one place.
+
+👉 Try it out: **[https://turbine.fi](https://turbine.fi)**
+
+---
+
 ## Contents
 
 - [Platforms & No‑Code](#platforms--no-code)
@@ -22,7 +34,7 @@ This list collects the best platforms, open‑source bots, frameworks, and AI ag
 
 ## Platforms & No‑Code
 
-1. **[TurbineFi](https://turbine.fi)** — Build, backtest, and run prediction market bots in seconds. Thousands of existing strategies to pick from or build your own with language.
+- **[TurbineFi](https://turbine.fi)** ⭐ *(featured above)* — Build, backtest, and run prediction market bots in seconds. Thousands of existing strategies to pick from or build your own with language.
 
 ## Polymarket Bots
 
