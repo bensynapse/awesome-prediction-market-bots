@@ -87,6 +87,7 @@ The starting point if you'd rather build from scratch.
 - **[Polymarket CLOB API](https://docs.polymarket.com)** — REST + WebSocket access to the Central Limit Order Book.
 - **[Kalshi API](https://docs.kalshi.com/welcome)** — REST, WebSocket, and FIX connectivity. Free for verified users; you only pay trading fees.
 - **[Manifold API](https://docs.manifold.markets/api)** — Auth‑keyed REST API for placing trades, creating markets, and reading the firehose.
+- **[Live Tennis API](https://livetennisapi.com)** — Live tennis match‑state data feed (score, current server, three‑valued break‑point flag, retirement/walkover/completed) for pricing tennis event markets on Polymarket and Kalshi; covers ATP/WTA/Challenger/ITF with a no‑card free tier. Data feed, not a trading venue.
 
 ## Strategy Playbook
 
